@@ -1,0 +1,25 @@
+# Godot 4 editor cache and imported files
+.godot/
+.import/
+*.tmp
+
+# Build and export output
+/build/
+/builds/
+/export/
+/exports/
+*.apk
+*.aab
+*.idsig
+
+# Android signing keys and local credentials
+*.keystore
+*.jks
+/keys/
+export_credentials.cfg
+.godot/export_credentials.cfg
+
+# Environment files and logs
+.env
+.env.*
+*.log
